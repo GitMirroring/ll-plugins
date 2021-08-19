@@ -17,7 +17,7 @@ LV2PEG = lv2peg
 # Don't modify any variables below this line
 SHELL := /bin/bash
 UNAME = $(shell uname)
-
+PACKAGE_DISPLAY_NAME ?= $(PACKAGE_NAME)
 
 all: really-all
 
