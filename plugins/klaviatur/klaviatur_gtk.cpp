@@ -111,7 +111,7 @@ public:
 protected:
 
   void handle_keypress(unsigned char key) {
-    unsigned char data[3] = { 0x90, key, int(m_vel.get_value()) };
+    unsigned char data[3] = { 0x90, key, uint8_t(m_vel.get_value()) };
     write_midi(k_midi_input, 3, data);
   }
   
@@ -123,15 +123,15 @@ protected:
   
   
   void handle_cc_change() {
-    unsigned char data[3] = { 0xB0, int(m_cc_sbn.get_value()),
-                              int(m_cc.get_value()) };
+    unsigned char data[3] = { 0xB0, uint8_t(m_cc_sbn.get_value()),
+                              uint8_t(m_cc.get_value()) };
     write_midi(k_midi_input, 3, data);
   }
   
   
   void handle_pitch_change() {
     int value = int(m_pitch.get_value()) + 8192;
-    unsigned char data[3] = { 0xE0, int(value & 127), int(value >> 7) };
+    unsigned char data[3] = { 0xE0, uint8_t(value & 127), uint8_t(value >> 7) };
     write_midi(k_midi_input, 3, data);
   }
   
