@@ -65,7 +65,6 @@ PLUGINARCHIVES = `pkg-config --libs lv2-plugin`
 PLUGINCFLAGS = `pkg-config --cflags lv2-plugin`
 ADVANCEDARCHIVES = $(PLUGINARCHIVES)
 ADVANCEDCFLAGS = $(PLUGINCFLAGS)
-RESIDENTGUI = lv2soname '<http://ll-plugins.nongnu.org/lv2/dev/klaviatur/0.0.0/gui>' '<http://lv2plug.in/ns/extensions/ui\#requiredFeature>' -lgtkmm-2.4
 
 # Control2MIDI
 control2midi_lv2_MODULES = control2midi.so
@@ -91,9 +90,8 @@ klaviatur_gtk_lv2_MANIFEST = gui_manifest.ttl
 klaviatur_gtk_lv2_SOURCEDIR = plugins/klaviatur
 klaviatur_gtk_so_SOURCES = klaviatur_gtk.cpp
 klaviatur_gtk_so_CFLAGS = `pkg-config --cflags lv2-gui` -Ilibraries/widgets
-klaviatur_gtk_so_LDFLAGS = `pkg-config --libs lv2-gui` 
+klaviatur_gtk_so_LDFLAGS = `pkg-config --libs lv2-gui` -z nodelete
 klaviatur_gtk_so_ARCHIVES = libraries/widgets/libkeyboard.a
-klaviatur_gtk_lv2_POSTINSTALL = $(RESIDENTGUI) >> klaviatur.lv2/klaviatur.ttl
 
 # Arpeggiator
 arpeggiator_lv2_MODULES = arpeggiator.so
