@@ -4,7 +4,6 @@ PKG_DEPS = \
 	cairomm-1.0>=1.2.4 \
 	gtkmm-2.4>=2.8.8 \
 	jack>=0.109.0 \
-	lash-1.0>=0.5.1 \
 	lv2-plugin>=1.0.0 \
 	lv2-gui>=1.0.0 \
 	paq>=1.0.0 \
@@ -55,8 +54,8 @@ elven_SOURCES = \
 	lv2host.hpp lv2host.cpp \
 	main.cpp \
 	midiutils.hpp
-elven_CFLAGS = `pkg-config --cflags jack gtkmm-2.4 lash-1.0 sigc++-2.0 lv2-plugin lv2-gui paq` -Ilibraries/components -DVERSION=\"$(PACKAGE_VERSION)\"
-elven_LDFLAGS = `pkg-config --libs jack gtkmm-2.4 lash-1.0 sigc++-2.0 paq` -lpthread -ldl
+elven_CFLAGS = `pkg-config --cflags jack gtkmm-2.4 sigc++-2.0 lv2-plugin lv2-gui paq` -Ilibraries/components -DVERSION=\"$(PACKAGE_VERSION)\"
+elven_LDFLAGS = `pkg-config --libs jack gtkmm-2.4 sigc++-2.0 paq` -lpthread -ldl
 elven_SOURCEDIR = programs/elven
 
 
