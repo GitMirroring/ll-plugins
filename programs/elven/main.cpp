@@ -2,7 +2,7 @@
     
     main.cpp - Main source file for the LV2 host Elven
     
-    Copyright (C) 2006-2007 Lars Luthman <lars.luthman@gmail.com>
+    Copyright (C) 2006-2007 Lars Luthman <mail@larsluthman.net>
     
     This program is free software; you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
@@ -401,7 +401,7 @@ void sigchild(int signal) {
 void print_version() {
   clog<<"Elven is an (E)xperimental (LV)2 (E)xecution e(N)vironment.\n"
       <<"Version " VERSION 
-      <<", (C) 2006-2007 Lars Luthman <lars.luthman@gmail.com>\n"
+      <<", (C) 2006-2007 Lars Luthman <mail@larsluthman.net>\n"
       <<"Released under the GNU General Public License, version 3 or later.\n"
       <<endl;
 }

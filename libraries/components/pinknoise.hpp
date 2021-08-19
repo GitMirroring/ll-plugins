@@ -5,7 +5,7 @@
     Uses an algorithm designed by Larry Trammell, see
     http://home.earthlink.net/~ltrammell/tech/newpink.htm
 
-    Copyright (C) 2007 Lars Luthman <lars.luthman@gmail.com>
+    Copyright (C) 2007 Lars Luthman <mail@larsluthman.net>
     
     This program is free software; you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by

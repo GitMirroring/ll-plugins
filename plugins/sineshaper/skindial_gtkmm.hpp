@@ -2,7 +2,7 @@
     
     skindial_gtkmm.hpp - A skinnable knob widget for gtkmm
     
-    Copyright (C) 2006-2007 Lars Luthman <lars.luthman@gmail.com>
+    Copyright (C) 2006-2007 Lars Luthman <mail@larsluthman.net>
     Based on the Qt SkinDial widget by Benno Senoner <sbenno@gardena.net>
     
     This program is free software; you can redistribute it and/or modify

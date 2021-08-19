@@ -2,7 +2,7 @@
     
     sineshaperwidget.cpp - A GUI for the Sineshaper LV2 synth plugin
     
-    Copyright (C) 2006-2007 Lars Luthman <lars.luthman@gmail.com>
+    Copyright (C) 2006-2007 Lars Luthman <mail@larsluthman.net>
     
     This program is free software; you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
@@ -462,7 +462,7 @@ void SineshaperWidget::show_about() {
   dlg.set_name("Sineshaper");
   dlg.set_version(VERSION);
   dlg.set_logo(Gdk::Pixbuf::create_from_file(m_bundle + "icon.svg", 120, -1));
-  dlg.set_copyright("\u00a9 2006-2008 Lars Luthman <lars.luthman@gmail.com>");
+  dlg.set_copyright("\u00a9 2006-2008 Lars Luthman <mail@larsluthman.net>");
   dlg.set_website("http://ll-plugins.nongnu.org");
   dlg.set_license("This program is free software: you can redistribute it and/or modify\n"
 		  "it under the terms of the GNU General Public License as published by\n"

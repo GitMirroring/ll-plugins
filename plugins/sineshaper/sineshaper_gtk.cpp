@@ -2,7 +2,7 @@
     
     sineshaper_gtk.cpp - A GUI for the Sineshaper LV2 synth
     
-    Copyright (C) 2006-2007  Lars Luthman <lars.luthman@gmail.com>
+    Copyright (C) 2006-2007  Lars Luthman <mail@larsluthman.net>
     
     This program is free software; you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by

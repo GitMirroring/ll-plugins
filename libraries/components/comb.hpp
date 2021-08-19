@@ -2,7 +2,7 @@
     
     comb.hpp - a simple comb filter
     
-    Copyright (C) 2007 Lars Luthman <larsl@users.sourceforge.net>
+    Copyright (C) 2007 Lars Luthman <mail@larsluthman.net>
     
     This program is free software; you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
