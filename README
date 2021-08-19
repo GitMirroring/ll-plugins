@@ -6,7 +6,7 @@ In order to build ll-plugins you need to have the following packages installed:
 	gtkmm         >= 2.8.8
 	libjack       >= 0.109.0
 	lv2-c++-tools >= 1.0.0
-	libsndfile    >= 1.0.16
+	libsndfile    >= 1.0.18
 	libsamplerate >= 0.1.2
 
 You can download the latest released version of ll-plugins from
