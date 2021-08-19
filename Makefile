@@ -11,6 +11,11 @@ PKG_DEPS = \
 	samplerate>=0.1.2
 
 
+# Disable all deprecation warnings from Glib, they are caused by GTK and GDK,
+# not us.
+IGNORE_DEPRECATIONS = -DGLIB_DISABLE_DEPRECATION_WARNINGS
+
+
 DOCS = AUTHORS COPYING INSTALL ChangeLog README
 
 
@@ -38,11 +43,11 @@ LV2_BUNDLES = \
 # Archives with useful code bits
 
 libkeyboard_a_SOURCES = keyboard.hpp keyboard.cpp
-libkeyboard_a_CFLAGS = `pkg-config --cflags gtkmm-2.4`
+libkeyboard_a_CFLAGS = `pkg-config --cflags gtkmm-2.4` $(IGNORE_DEPRECATIONS)
 libkeyboard_a_SOURCEDIR = libraries/widgets
 
 libvuwidget_a_SOURCES = vuwidget.hpp vuwidget.cpp
-libvuwidget_a_CFLAGS = `pkg-config --cflags gtkmm-2.4`
+libvuwidget_a_CFLAGS = `pkg-config --cflags gtkmm-2.4` $(IGNORE_DEPRECATIONS)
 libvuwidget_a_SOURCEDIR = libraries/widgets
 
 
@@ -54,7 +59,7 @@ elven_SOURCES = \
 	lv2host.hpp lv2host.cpp \
 	main.cpp \
 	midiutils.hpp
-elven_CFLAGS = `pkg-config --cflags jack gtkmm-2.4 sigc++-2.0 lv2-plugin lv2-gui paq` -Ilibraries/components -DVERSION=\"$(PACKAGE_VERSION)\"
+elven_CFLAGS = `pkg-config --cflags jack gtkmm-2.4 sigc++-2.0 lv2-plugin lv2-gui paq` -Ilibraries/components -DVERSION=\"$(PACKAGE_VERSION)\" $(IGNORE_DEPRECATIONS)
 elven_LDFLAGS = `pkg-config --libs jack gtkmm-2.4 sigc++-2.0 paq` -lpthread -ldl
 elven_SOURCEDIR = programs/elven
 
@@ -89,7 +94,7 @@ klaviatur_gtk_lv2_MODULES = klaviatur_gtk.so
 klaviatur_gtk_lv2_MANIFEST = gui_manifest.ttl
 klaviatur_gtk_lv2_SOURCEDIR = plugins/klaviatur
 klaviatur_gtk_so_SOURCES = klaviatur_gtk.cpp
-klaviatur_gtk_so_CFLAGS = `pkg-config --cflags lv2-gui` -Ilibraries/widgets
+klaviatur_gtk_so_CFLAGS = `pkg-config --cflags lv2-gui` -Ilibraries/widgets $(IGNORE_DEPRECATIONS)
 klaviatur_gtk_so_LDFLAGS = `pkg-config --libs lv2-gui` -z nodelete
 klaviatur_gtk_so_ARCHIVES = libraries/widgets/libkeyboard.a
 
@@ -115,7 +120,7 @@ peakmeter_gtk_lv2_MODULES = peakmeter_gtk.so
 peakmeter_gtk_lv2_SOURCEDIR = plugins/peakmeter
 peakmeter_gtk_lv2_MANIFEST = gui_manifest.ttl
 peakmeter_gtk_so_SOURCES = peakmeter_gtk.cpp
-peakmeter_gtk_so_CFLAGS = `pkg-config --cflags gtkmm-2.4 lv2-gui` -Ilibraries/widgets
+peakmeter_gtk_so_CFLAGS = `pkg-config --cflags gtkmm-2.4 lv2-gui` -Ilibraries/widgets $(IGNORE_DEPRECATIONS)
 peakmeter_gtk_so_LDFLAGS = `pkg-config --libs gtkmm-2.4 lv2-gui` 
 peakmeter_gtk_so_ARCHIVES = libraries/widgets/libvuwidget.a
 
@@ -124,7 +129,7 @@ envelope_gtk_lv2_MODULES = envelope_gtk.so
 envelope_gtk_lv2_SOURCEDIR = plugins/envelope
 envelope_gtk_lv2_MANIFEST = gui_manifest.ttl
 envelope_gtk_so_SOURCES = envelope_gtk.cpp
-envelope_gtk_so_CFLAGS = `pkg-config --cflags gtkmm-2.4 lv2-gui` -Ilibraries/widgets
+envelope_gtk_so_CFLAGS = `pkg-config --cflags gtkmm-2.4 lv2-gui` -Ilibraries/widgets $(IGNORE_DEPRECATIONS)
 envelope_gtk_so_LDFLAGS = `pkg-config --libs gtkmm-2.4 lv2-gui` 
 envelope_gtk_so_ARCHIVES = libraries/widgets/libenvelopeeditor.a
 
@@ -174,7 +179,7 @@ sineshaper_gtk_so_SOURCES = \
 	sineshaper_gtk.cpp \
 	sineshaperwidget.cpp sineshaperwidget.hpp \
 	skindial_gtkmm.cpp skindial_gtkmm.hpp
-sineshaper_gtk_so_CFLAGS = `pkg-config --cflags lv2-gui`
+sineshaper_gtk_so_CFLAGS = `pkg-config --cflags lv2-gui` $(IGNORE_DEPRECATIONS)
 sineshaperwidget_cpp_CFLAGS = -DVERSION=\"$(PACKAGE_VERSION)\"
 sineshaper_gtk_so_LDFLAGS = `pkg-config --libs lv2-gui` 
 sineshaper_gtk_so_SOURCEDIR = plugins/sineshaper
@@ -201,7 +206,7 @@ rudolf556_gtk_lv2_SOURCEDIR = plugins/rudolf556
 rudolf556_gtk_so_SOURCES = \
 	rudolf556_gtk.cpp \
 	rudolf556widget.cpp rudolf556widget.hpp
-rudolf556_gtk_so_CFLAGS = `pkg-config --cflags lv2-gui`
+rudolf556_gtk_so_CFLAGS = `pkg-config --cflags lv2-gui` $(IGNORE_DEPRECATIONS)
 rudolf556_gtk_so_LDFLAGS = `pkg-config --libs lv2-gui` 
 
 
