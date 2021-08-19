@@ -1,5 +1,12 @@
 PACKAGE_NAME = ll-plugins
 PACKAGE_VERSION = $(shell ./VERSION)
+PACKAGE_WEBPAGE = "https://www.nongnu.org/ll-plugins/"
+PACKAGE_BUGTRACKER = "https://savannah.nongnu.org/bugs/?group=ll-plugins"
+PACKAGE_VC = "https://git.savannah.nongnu.org/cgit/ll-plugins.git"
+
+PACKAGE_DESCRIPTION = \
+	ll-plugins is a collection of LV2 plugins and a simple LV2 host.
+
 PKG_DEPS = \
 	cairomm-1.0>=1.2.4 \
 	gtkmm-2.4>=2.8.8 \
