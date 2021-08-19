@@ -124,15 +124,6 @@ peakmeter_gtk_so_CFLAGS = `pkg-config --cflags gtkmm-2.4 lv2-gui` -Ilibraries/wi
 peakmeter_gtk_so_LDFLAGS = `pkg-config --libs gtkmm-2.4 lv2-gui` 
 peakmeter_gtk_so_ARCHIVES = libraries/widgets/libvuwidget.a
 
-# VU meter GUI
-envelope_gtk_lv2_MODULES = envelope_gtk.so
-envelope_gtk_lv2_SOURCEDIR = plugins/envelope
-envelope_gtk_lv2_MANIFEST = gui_manifest.ttl
-envelope_gtk_so_SOURCES = envelope_gtk.cpp
-envelope_gtk_so_CFLAGS = `pkg-config --cflags gtkmm-2.4 lv2-gui` -Ilibraries/widgets $(IGNORE_DEPRECATIONS)
-envelope_gtk_so_LDFLAGS = `pkg-config --libs gtkmm-2.4 lv2-gui` 
-envelope_gtk_so_ARCHIVES = libraries/widgets/libenvelopeeditor.a
-
 # Math constants
 math-constants_lv2_MODULES = math-constants.so
 math-constants_so_SOURCES = math-constants.cpp
