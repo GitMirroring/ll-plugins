@@ -65,8 +65,9 @@ elven_SOURCES = \
 	lv2guihost.hpp lv2guihost.cpp \
 	lv2host.hpp lv2host.cpp \
 	main.cpp \
-	midiutils.hpp
-elven_CFLAGS = `pkg-config --cflags jack gtkmm-2.4 sigc++-2.0 lv2-plugin lv2-gui paq` -Ilibraries/components -DVERSION=\"$(PACKAGE_VERSION)\" $(IGNORE_DEPRECATIONS)
+	midiutils.hpp \
+	ringbuffer.hpp
+elven_CFLAGS = `pkg-config --cflags jack gtkmm-2.4 sigc++-2.0 lv2-plugin lv2-gui paq` -DVERSION=\"$(PACKAGE_VERSION)\" $(IGNORE_DEPRECATIONS)
 elven_LDFLAGS = `pkg-config --libs jack gtkmm-2.4 sigc++-2.0 paq` -lpthread -ldl
 elven_SOURCEDIR = programs/elven
 
@@ -93,7 +94,7 @@ klaviatur_lv2_DATA = manifest.ttl klaviatur.ttl
 klaviatur_lv2_PEGFILES = klaviatur.peg
 klaviatur_lv2_SOURCEDIR = plugins/klaviatur
 klaviatur_so_SOURCES = klaviatur.cpp
-klaviatur_so_CFLAGS = $(PLUGINCFLAGS) -Ilibraries/components
+klaviatur_so_CFLAGS = $(PLUGINCFLAGS)
 klaviatur_so_LDFLAGS = $(PLUGINARCHIVES)
 
 # Klaviatur GUI
@@ -157,6 +158,7 @@ sineshaper_lv2_SOURCEDIR = plugins/sineshaper
 sineshaper_lv2_PEGFILES = sineshaper.peg
 sineshaper_so_SOURCES = \
 	adsr.hpp \
+	dcblocker.hpp \
 	delay.hpp \
 	frequencytable.hpp \
 	midiiterator.hpp \
@@ -165,7 +167,7 @@ sineshaper_so_SOURCES = \
 	sineshaperports.hpp \
 	slide.hpp \
 	wavewrapper.hpp
-sineshaper_so_CFLAGS = `pkg-config --cflags lv2-plugin` -Ilibraries/components
+sineshaper_so_CFLAGS = `pkg-config --cflags lv2-plugin`
 sineshaper_so_LDFLAGS = `pkg-config --libs lv2-plugin`
 
 # Sineshaper GUI
@@ -206,34 +208,6 @@ rudolf556_gtk_so_SOURCES = \
 	rudolf556widget.cpp rudolf556widget.hpp
 rudolf556_gtk_so_CFLAGS = `pkg-config --cflags lv2-gui` $(IGNORE_DEPRECATIONS)
 rudolf556_gtk_so_LDFLAGS = `pkg-config --libs lv2-gui` 
-
-
-
-# The shared headers need to go in the distribution too
-EXTRA_DIST = \
-	libraries/components/adsr.hpp \
-	libraries/components/chebyshevshaper.hpp \
-	libraries/components/dcblocker.hpp \
-	libraries/components/delay.hpp \
-	libraries/components/delayline.hpp \
-	libraries/components/envelopegenerator.hpp \
-	libraries/components/filter.hpp \
-	libraries/components/frequencytable.hpp \
-	libraries/components/householderfdn.hpp \
-	libraries/components/ladspawrapper.hpp \
-	libraries/components/markov.hpp \
-	libraries/components/monophonicmidinote.hpp \
-	libraries/components/monostep.hpp \
-	libraries/components/mooglpf.hpp \
-	libraries/components/pdosc.hpp \
-	libraries/components/polyphonicmidinote.hpp \
-	libraries/components/programmanager.hpp \
-	libraries/components/randomsineoscillator.hpp \
-	libraries/components/ringbuffer.hpp \
-	libraries/components/sineoscillator.hpp \
-	libraries/components/slide.hpp \
-	libraries/components/voicehandler.hpp \
-	libraries/components/wavewrapper.hpp
 
 
 # Do the magic
