@@ -11,7 +11,7 @@ In order to build ll-plugins you need to have the following packages installed:
 
 You can download the latest released version of ll-plugins from
 
-  http://ll-plugins.nongnu.org
+  https://www.nongnu.org/ll-plugins/
 
 You can also get the latest development code from the Git repository using
 this command:
