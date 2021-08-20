@@ -1,8 +1,8 @@
 Version 0.2.x (ONGOING):
-	* Added -ldl to Elven linker flags (reported by Dave Robillard)
-	* Fixed the default MIDI CC mapping in Sineshaper
-	* Fixed GUI updates on MIDI CC changes in Elven
-	* Removed LASH support in Elven
+	* Elven: Added -ldl to linker flags (reported by Dave Robillard)
+	* Elven: Fixed GUI updates on MIDI CC changes
+	* Elven: Removed LASH support
+	* Sineshaper: Fixed the default MIDI CC mapping
 	* Updated all email addresses
 
 Version 0.2.8 (2010-02-12):
