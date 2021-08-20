@@ -16,7 +16,7 @@ You can download the latest released version of ll-plugins from
 You can also get the latest development code from the Git repository using
 this command:
 
-  git clone git://git.sv.gnu.org/ll-plugins.git
+  git clone https://git.savannah.gnu.org/git/ll-plugins.git
 
 Beware that the development code may not work or even compile.
 
