@@ -25,7 +25,8 @@
 
 #include <gtkmm.h>
 
-#include "lv2gui.hpp"
+#include <lv2gui.hpp>
+
 #include "vuwidget.hpp"
 
 

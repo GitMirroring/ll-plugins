@@ -25,14 +25,14 @@
 #define LADSPAWRAPPER_HPP
 
 #include <iostream>
-
-using namespace std;
-
 #include <string>
 #include <vector>
 #include <dlfcn.h>
 
 #include <ladspa.h>
+
+
+using namespace std;
 
 
 class LADSPAWrapper {

@@ -25,8 +25,8 @@
 #include <string>
 
 #include <gtkmm.h>
+#include <lv2gui.hpp>
 
-#include "lv2gui.hpp"
 #include "klaviatur.peg"
 #include "keyboard.hpp"
 

@@ -35,10 +35,10 @@
 #include <jack/jack.h>
 #include <jack/midiport.h>
 #include <gtkmm.h>
+#include <lv2_event_helpers.h>
 
 #include "lv2guihost.hpp"
 #include "lv2host.hpp"
-#include <lv2_event_helpers.h>
 #include "debug.hpp"
 #include "midiutils.hpp"
 

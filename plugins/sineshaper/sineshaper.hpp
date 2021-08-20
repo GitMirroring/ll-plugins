@@ -23,7 +23,8 @@
 #ifndef SINESHAPER_HPP
 #define SINESHAPER_HPP
 
-#include "lv2plugin.hpp"
+#include <lv2plugin.hpp>
+
 #include "sineoscillator.hpp"
 #include "adsr.hpp"
 #include "frequencytable.hpp"

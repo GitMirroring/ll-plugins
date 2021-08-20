@@ -26,8 +26,8 @@
 
 #include <samplerate.h>
 #include <sndfile.h>
+#include <lv2synth.hpp>
 
-#include "lv2synth.hpp"
 #include "rudolf556.peg"
 
 

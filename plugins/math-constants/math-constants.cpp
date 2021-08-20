@@ -25,7 +25,7 @@
 #include <cmath>
 #include <iostream>
 
-#include "lv2plugin.hpp"
+#include <lv2plugin.hpp>
 
 
 namespace {

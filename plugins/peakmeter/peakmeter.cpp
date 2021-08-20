@@ -23,7 +23,8 @@
 
 #include <cmath>
 
-#include "lv2plugin.hpp"
+#include <lv2plugin.hpp>
+
 #include "peakmeter.peg"
 
 
