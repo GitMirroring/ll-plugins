@@ -1,4 +1,4 @@
-Version 0.2.x (ONGOING):
+Version 0.2.33 (2021-08-25):
 	* Elven: Added -ldl to linker flags (reported by Dave Robillard)
 	* Elven: Fixed GUI updates on MIDI CC changes
 	* Elven: Removed LASH support
